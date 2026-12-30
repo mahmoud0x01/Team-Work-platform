@@ -144,8 +144,8 @@ All HTML pages are served at top-level routes (`/login`, `/dashboard`, `/teams`,
 ### 1 — Clone
 
 ```bash
-git clone https://github.com/yourusername/team_work_api.git
-cd team_work_api
+git clone https://github.com/mahmoud0x01/Team-Work-platform.git
+cd Team-Work-platform
 ```
 
 ### 2 — Virtual environment
